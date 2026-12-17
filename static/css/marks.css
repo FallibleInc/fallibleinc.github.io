@@ -1,0 +1,30 @@
+:root{--paper:#fff;--ink:#101010}
+.mark-grid{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 clamp(12px,2.5vw,48px);padding:0;margin:0;align-items:center}
+.mark-grid li{min-width:0}
+.mark-grid a,.mark-grid button{width:100%;min-height:clamp(112px,9.7vw,148px);display:flex;align-items:center;justify-content:center;outline-offset:-5px}
+.mark-grid img{display:block;object-fit:contain;max-width:86%;width:var(--width,154px);height:var(--height,46px);user-select:none;filter:grayscale(1);opacity:.62;transition:filter .22s ease,opacity .22s ease}
+.mark-grid :is(a,button):is(:focus-visible,:active) img{filter:none;opacity:1}
+@media(hover:hover){.mark-grid :is(a,button):hover img{filter:none;opacity:1}}
+#disclosures{padding-block:36px 54px}
+#disclosure-heading{text-wrap:balance}
+#disclosures .mark-grid{grid-template-columns:repeat(3,minmax(0,1fr));column-gap:clamp(20px,3.25vw,62px);margin:-18px 0 0;max-width:765px}
+#disclosures a{min-height:clamp(100px,8.3vw,134px)}
+#disclosures img{max-width:82%}
+@media(min-width:1060px){
+ #disclosures .mark-grid{grid-template-columns:repeat(5,minmax(0,1fr));column-gap:clamp(12px,1.65vw,24px)}
+ #disclosures img{max-width:89%}
+}
+@media(min-width:761px) and (max-width:1059px){
+ #disclosures li:last-child:nth-child(3n+1){grid-column:2}
+}
+@media(max-width:960px){.mark-grid{grid-template-columns:repeat(3,minmax(0,1fr))}#disclosures{grid-template-columns:26% minmax(0,1fr)}}
+@media(max-width:760px){
+ .mark-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 6vw}
+ .mark-grid :is(a,button){min-height:clamp(93px,20vw,124px)}
+ .mark-grid img{max-height:44px;max-width:91%}
+ #disclosures{padding:24px 0 26px}#disclosures .mark-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:2px 3vw;margin:0}#disclosures h2{margin-bottom:22px}
+ #disclosures a{min-height:clamp(72px,19vw,110px)}
+ #disclosures img{max-width:89%;max-height:clamp(31px,8.5vw,52px)}
+}
+@media(prefers-reduced-motion:reduce){.mark-grid img{transition:none}}
+#disclosures img[alt="Zomato"]{max-height:none;height:auto;aspect-ratio:3.7;object-fit:cover}

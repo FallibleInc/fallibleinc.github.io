@@ -1,0 +1,43 @@
+.intro{padding:clamp(54px,5.8vw,95px) 0 clamp(38px,3.6vw,63px);border-bottom:1px solid var(--ink)}
+.mark-grid{padding:26px 0 clamp(70px,8vw,120px)}
+dialog{width:min(94vw,630px);max-height:85dvh;padding:0;background:#fff;color:var(--ink);border:0;margin:auto;overscroll-behavior:contain}
+dialog::backdrop{background:rgba(0,0,0,.34)}
+body:has(dialog[open]){overflow:hidden}
+.dialog-head{display:flex;justify-content:space-between;align-items:center;gap:16px;position:sticky;top:0;background:#fff;padding:32px 34px 20px;z-index:1}
+.dialog-head h2{font:460 clamp(30px,3vw,44px)/1.1 var(--serif);letter-spacing:-.04em;margin:0}
+.dialog-head button{display:grid;place-items:center;flex:none;min-width:44px;height:44px;margin-right:-10px}
+.dialog-head button::before,.dialog-head button::after{content:"";width:21px;height:1.5px;background:currentColor;transform:rotate(45deg);grid-area:1 / 1}
+.dialog-head button::after{transform:rotate(-45deg)}
+.articles{list-style:none;margin:0;padding:0 34px 26px}
+.articles a{border-top:1px solid var(--rule);display:flex;align-items:center;justify-content:space-between;gap:18px;font-size:18px;line-height:1.35;padding:21px 3px 21px 0;color:inherit;letter-spacing:-.024em}
+.articles span{display:block;color:var(--soft);font-size:13px;margin:6px 0 0}
+.articles a:hover{border-color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+.articles .x{flex:none}
+@media(max-width:760px){.mark-grid{padding:18px 0 54px}.dialog-head{padding:24px 23px 16px}.articles{padding:0 23px 20px}.articles a{font-size:17px;padding-block:18px}}
+
+@supports not selector(dialog:modal){
+ dialog:target{display:block;position:static;margin:30px auto}
+}
+/* Optical sizing */
+.mark-grid{grid-template-columns:repeat(4,minmax(0,1fr));column-gap:clamp(16px,2vw,36px)}
+.mark-grid li{display:flex;justify-content:center;align-items:center}
+.mark-grid img{opacity:.69;max-width:88%}
+.mark-grid .frame-bank,.mark-grid .frame-agconnect,.mark-grid .frame-scmedia{display:grid;place-items:center;overflow:hidden;position:relative}
+.mark-grid .frame-bank{width:min(94%,207px);aspect-ratio:4.8}
+.mark-grid .frame-agconnect{width:63px;aspect-ratio:1}
+.mark-grid .frame-scmedia{width:66px;aspect-ratio:1}
+.mark-grid :is(.frame-bank,.frame-agconnect,.frame-scmedia) img{position:absolute;width:100%;height:auto;max-height:none;max-width:none;left:50%;top:50%;transform:translate(-50%,-50%)}
+.mark-grid .frame-agconnect img{width:139%}
+.mark-grid .frame-scmedia img{width:273%}
+.mark-grid img[alt="PC Perspective"]{border-radius:3px}
+.mark-grid img[alt="Centre for Internet and Society"],.mark-grid img[alt="The Hindu"],.mark-grid img[alt="Smashing Magazine"]{opacity:.81}
+.mark-grid img[alt="Computerworld"],.mark-grid img[alt="Network World"],.mark-grid img[alt="Medium"]{opacity:.56}
+.mark-grid img[alt="International Business Times"]{width:90px}
+@media(max-width:960px){.mark-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+ .mark-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:6vw}
+ .mark-grid li img{max-width:92%;max-height:50px}
+ .mark-grid .frame-agconnect,.mark-grid .frame-scmedia{width:50px}
+ .mark-grid .frame-bank{width:min(100%,190px)}
+ .mark-grid img[alt="International Business Times"]{width:78px}
+}

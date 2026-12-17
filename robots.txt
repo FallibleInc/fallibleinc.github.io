@@ -1,4 +1,4 @@
-# robotstxt.org/
+User-agent: *
+Allow: /
 
-User-agent: * 
-Disallow:
+Sitemap: https://fallible.co/sitemap.xml

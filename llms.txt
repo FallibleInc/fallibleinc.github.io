@@ -1,0 +1,31 @@
+# Fallible
+
+> Independent security research and consulting. Fallible reviews security architecture, AI agents, sandboxes, payment infrastructure, applications and APIs.
+
+Contact [hello@fallible.co](mailto:hello@fallible.co) for enquiries.
+
+## Security reviews
+
+- [End-to-end security architecture](https://fallible.co/services/#architecture)
+- [AI agent permissions](https://fallible.co/services/#agents)
+- [Sandboxing and isolation for untrusted code](https://fallible.co/services/#sandboxing)
+- [Payment infrastructure](https://fallible.co/services/#payments)
+- [Application and source code reviews](https://fallible.co/services/#applications)
+- [Review scope and deliverables](https://fallible.co/services/#scope)
+- [Services in Markdown](https://fallible.co/services/index.md)
+
+## Evidence
+
+- [Selected work](https://fallible.co/work/index.md)
+- [Android app research and independent reporting](https://fallible.co/work/#study)
+- [Vulnerability disclosures](https://fallible.co/work/#disclosures) — Organisations that received security reports. A disclosure does not establish a paid engagement.
+- [Open source projects](https://fallible.co/work/#code)
+- [Writing by the team](https://fallible.co/work/#writing)
+- [Press coverage and references by publication](https://fallible.co/press/index.md)
+- [Fallible blog archive](https://fallible.co/blog/)
+
+## Engagement policies
+
+- [Privacy Policy](https://fallible.co/privacy.html)
+- [Terms of Service](https://fallible.co/terms.html)
+- [Refund Policy](https://fallible.co/refund.html)

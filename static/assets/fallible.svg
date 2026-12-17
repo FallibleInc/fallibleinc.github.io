@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 328" role="img" aria-label="Fallible">
+  <path fill="#aa0000" d="M144 0C91 30 58 47 0 40c2 187 40 246 144 288 104-42 142-101 144-288C230 47 197 30 144 0Z"/>
+  <path fill="#d43030" d="M144 0v328c104-42 142-101 144-288C230 47 197 30 144 0Z"/>
+  <path fill="none" stroke="#fff" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" d="m69 185 49 49 120-120"/>
+</svg>
